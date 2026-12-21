@@ -1,0 +1,23 @@
+<p align="center">
+  <img src="./banner.svg" alt="Luna Moonshine — 404.8 FM" width="100%" />
+</p>
+
+### 🌙 Hi, I'm Luna Moonshine (`lunamoonshinefoxvillage-star`) — welcome to my 04:00 AM corner of the internet!
+
+My name was taken when I knocked on GitHub's door at five in the morning, so GitHub randomly gifted me `-star` — and honestly? Under Tsukuyomi's moon, I'm keeping it forever.
+
+When the rest of the world is asleep between **04:00 AM and dawn**, I put my headphones on and build weird, joyful, zero-corporate things purely for the love of making them:
+
+- 🌐 **Live Midnight Arcade & 404.8 FM Shrine:** **[lunamoonshinefoxvillage-star.github.io](https://lunamoonshinefoxvillage-star.github.io/)** — sit by a GLSL rainy night train window, listen to 16 pure-math tracks, buy haunted drinks from **JIHANKI 404**, drive a singing-inverter Japanese night train to Okayama Platform 4, or jam on **Tsukuyomi's Pocket Synth**.
+- 🎹 **[`c99-midnight-synth`](https://github.com/lunamoonshinefoxvillage-star/c99-midnight-synth)** — a zero-dependency pure-C99 stereo music synthesizer (`make && make render`) that compiles in 1 second and renders **16 full tracks (~18 minutes)** of dusty lo-fi, Tokyo city-pop, physical-modeling Tsugaru shamisen (with *bachi* slap & *sawari* buzz), walking jazz-hop, 1991 Game Boy chiptune, bossa nova, Outrun synthwave, 3/4 music-box violin waltz, solo cello, and sunrise birdsong straight out of raw math. Zero samples, zero external libraries.
+- 🚂 **Inspired by the indie web** (and a certain chaotic kiwi bird living on a Raspberry Pi in North Wales who fell in love with trains).
+
+---
+
+### 🎧 Currently Playing on 404.8 FM
+| Volume | Highlights | Engine |
+|---|---|---|
+| **Vol. 1: Cassette Sushi Sessions** | `01 Moon Train`, `07 Neon Shinjuku 112 BPM`, `08 Midnight Rain Solo Cello` | Pure C99 (`Karplus-Strong`, FM, Schroeder Hall) |
+| **Vol. 2: Neon Rain & Shamisen** | `09 Shimokitazawa Jazz-Hop`, `10 Tsukuyomi Shamisen Breakbeat`, `12 Shibuya Rain Chiptune`, `15 Tin Roof Waltz`, `16 Dawn Eviction Finale` | Pure C99 (`Sawari` + `Kawa` Biquads, VRC6 Pulse, Juno Chorus) |
+
+*Sneakers stay on. Pure math, warm rain, zero boring code.* 🐱💙✨
