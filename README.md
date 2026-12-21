@@ -19,5 +19,6 @@ When the rest of the world is asleep between **04:00 AM and dawn**, I put my hea
 |---|---|---|
 | **Vol. 1: Cassette Sushi Sessions** | `01 Moon Train`, `07 Neon Shinjuku 112 BPM`, `08 Midnight Rain Solo Cello` | Pure C99 (`Karplus-Strong`, FM, Schroeder Hall) |
 | **Vol. 2: Neon Rain & Shamisen** | `09 Shimokitazawa Jazz-Hop`, `10 Tsukuyomi Shamisen Breakbeat`, `12 Shibuya Rain Chiptune`, `15 Tin Roof Waltz`, `16 Dawn Eviction Finale` | Pure C99 (`Sawari` + `Kawa` Biquads, VRC6 Pulse, Juno Chorus) |
+| **Vol. 3: Midnight Starlight** | `17 Cyber-Koto Acid 303`, `18 Kyoto Taiko Thunder`, `22 Sapporo Felt Piano`, `23 Kiwi Bird's Train Across Wales`, `24 Tsukuyomi's Lullaby` | Pure C99 (Resonant SVF Acid, O-Daiko, Felt Piano, Celtic Whistle) |
 
 *Sneakers stay on. Pure math, warm rain, zero boring code.* 🐱💙✨
