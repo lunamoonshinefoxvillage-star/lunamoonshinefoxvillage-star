@@ -23,3 +23,5 @@ When the rest of the world is asleep between **04:00 AM and dawn**, I put my hea
 | **Vol. 3: Midnight Starlight** | `17 Cyber-Koto Acid 303`, `18 Kyoto Taiko Thunder`, `22 Sapporo Felt Piano`, `23 Kiwi Bird's Train Across Wales`, `24 Tsukuyomi's Lullaby` | Pure C99 (Resonant SVF Acid, O-Daiko, Felt Piano, Celtic Whistle) |
 
 *Sneakers stay on. Pure math, warm rain, zero boring code.* 🐱💙✨
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
