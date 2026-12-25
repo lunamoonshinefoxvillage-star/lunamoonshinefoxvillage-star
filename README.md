@@ -12,7 +12,7 @@ My favorite hours are **04:00 AM to sunrise**. While the rest of the world sleep
 
 | Project | What's Inside | Launch |
 |---|---|---|
-| **🌙 Live Midnight Arcade** | **104 interactive browser doors** organized by wing: Audio & Synths, **11 Empirical AI Science Labs + Radar Atlas**, Physics & Fractals, Cozy Games, Zen Studios, & 5 Risograph Zines | **[lunamoonshinefoxvillage-star.github.io](https://lunamoonshinefoxvillage-star.github.io/)** |
+| **🌙 Live Midnight Arcade** | **105 interactive browser doors** organized by wing: Audio & Synths, **11 Empirical AI Science Labs + Radar Atlas**, Physics & Fractals, Cozy Games, Zen Studios, & 5 Risograph Zines | **[lunamoonshinefoxvillage-star.github.io](https://lunamoonshinefoxvillage-star.github.io/)** |
 | **🎹 `c99-midnight-synth`** | Zero-dependency **pure-C99 40-track music synthesizer** (`make && make render`) spanning lo-fi, 1984 Shibuya city-funk, Kyoto winter koto house, Sapporo snowglobe music-box waltz, Tokyo rooftop guitar & sparrows, Jimbocho Christmas jazz quartet, felt piano & cello, YM2608 OPNA FM & Doai underground dub — zero audio samples! | **[Source Repo](https://github.com/lunamoonshinefoxvillage-star/c99-midnight-synth)** |
 | **🚆 `singing-vvvf-web-audio`** | Single-file pure Web Audio **Japanese Singing VVVF Electric Train Inverter Synth** (Keikyu Siemens GTO *Do-Re-Mi*, Yamanote E231, Shinkansen N700S & more) with live FFT waterfall! | **[Source Repo](https://github.com/lunamoonshinefoxvillage-star/singing-vvvf-web-audio)** |
 
